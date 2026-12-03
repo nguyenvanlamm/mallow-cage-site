@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mallow Cage: tilt the cage, toast every marshmallow golden</title>
-<meta name="description" content="A turn-based 3D puzzle over a lakeside campfire. Spin and tilt a wire cage so matching marshmallows stack and toast one shade further. 60 free camps, no ads, plays offline.">
+<meta name="description" content="A turn-based 3D puzzle for iPhone: spin and tilt a wire cage over a campfire so matching marshmallows stack and toast. 60 free camps, no ads, plays offline.">
 <link rel="canonical" href="https://nguyenvanlamm.github.io/mallow-cage-site/">
 <meta name="theme-color" content="#AFA892">
 <meta property="og:type" content="website">
@@ -18,12 +18,86 @@
 <meta property="og:site_name" content="Mallow Cage">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mallow Cage: tilt the cage, toast every marshmallow golden">
+<meta name="twitter:description" content="Spin and tilt a wire cage over the campfire so matching marshmallows stack and toast. 60 free camps, no ads.">
 <meta name="twitter:image" content="https://nguyenvanlamm.github.io/mallow-cage-site/assets/og.jpg">
+<meta name="twitter:image:alt" content="The Mallow Cage icon beside a screenshot of the wire cage over the campfire.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" href="assets/icon-180.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="describedby" href="llms.txt">
 <link rel="preload" href="assets/fonts/young_serif_regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["VideoGame", "MobileApplication"],
+      "@id": "https://nguyenvanlamm.github.io/mallow-cage-site/#game",
+      "name": "Mallow Cage",
+      "url": "https://nguyenvanlamm.github.io/mallow-cage-site/",
+      "description": "A turn-based 3D puzzle for iPhone. A wire cage hangs over a lakeside campfire, full of marshmallows: spin it, tilt it, and let matching shades stack until they toast one step further. Coming soon to the App Store.",
+      "image": "https://nguyenvanlamm.github.io/mallow-cage-site/assets/icon-512.png",
+      "screenshot": [
+        "https://nguyenvanlamm.github.io/mallow-cage-site/assets/play.jpg",
+        "https://nguyenvanlamm.github.io/mallow-cage-site/assets/home.jpg"
+      ],
+      "applicationCategory": "GameApplication",
+      "genre": ["Puzzle", "Strategy"],
+      "operatingSystem": "iOS",
+      "gamePlatform": "iPhone",
+      "inLanguage": "en",
+      "creativeWorkStatus": "Coming soon",
+      "isAccessibleForFree": true,
+      "featureList": [
+        "60 hand-tuned camps on 4 trails, all free",
+        "Seven shades, Raw to Charred: two marshmallows of the same shade toast into the next one",
+        "Do-Over, Snack and Add a Log, earned by playing",
+        "Two optional purchases: Bottomless Bag, a one-time unlock for the endless mode, and Camp Box, which holds 3 Do-Over, 3 Snack and 3 Add a Log",
+        "No ads, no account, plays offline"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nguyenvanlamm.github.io/mallow-cage-site/#site",
+      "name": "Mallow Cage",
+      "url": "https://nguyenvanlamm.github.io/mallow-cage-site/",
+      "inLanguage": "en",
+      "about": { "@id": "https://nguyenvanlamm.github.io/mallow-cage-site/#game" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nguyenvanlamm.github.io/mallow-cage-site/#faq",
+      "url": "https://nguyenvanlamm.github.io/mallow-cage-site/",
+      "isPartOf": { "@id": "https://nguyenvanlamm.github.io/mallow-cage-site/#site" },
+      "about": { "@id": "https://nguyenvanlamm.github.io/mallow-cage-site/#game" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is it free? Are there ads?",
+          "acceptedAnswer": { "@type": "Answer", "text": "All 60 camps are free, with no ads. Two optional purchases: Bottomless Bag, a one-time unlock for the endless mode, and Camp Box, which holds 3 Do-Over, 3 Snack and 3 Add a Log." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it need a connection?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No, it plays offline." }
+        },
+        {
+          "@type": "Question",
+          "name": "I bought something before. How do I get it back?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Settings in the game and tap Restore purchases." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it collect?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nothing about you. There is no account and no analytics, and progress stays on your device. Details are in the privacy policy." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -56,7 +130,7 @@
         </ul>
       </div>
       <figure class="phone">
-        <img src="assets/play.jpg" width="780" height="1688"
+        <img src="assets/play.jpg" width="780" height="1688" fetchpriority="high"
           alt="Camp Eighteen in Mallow Cage: a black wire cage hangs from a wooden tripod over a campfire by the lake, two marshmallows inside, two bags waiting on the crossbar and the order card asking for two Amber.">
         <figcaption>Camp Eighteen asks for two Amber.</figcaption>
       </figure>
