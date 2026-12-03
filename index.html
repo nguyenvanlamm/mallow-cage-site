@@ -102,28 +102,28 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="hero">
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="./" aria-label="Mallow Cage home">
-        <span>Mallow Cage</span>
-        <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      </a>
-      <nav aria-label="Site">
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-      </nav>
-    </div>
-  </header>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Mallow Cage home">
+      <span>Mallow Cage</span>
+      <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </a>
+    <nav aria-label="Site">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
 
-  <main id="main">
+<main id="main">
+  <div class="hero">
     <div class="wrap hero-grid">
       <div>
         <h1>Tilt the cage. Toast every marshmallow golden.</h1>
         <p class="lede">A wire cage hangs over a lakeside campfire, full of marshmallows. Spin it, tilt it, and let
           matching shades stack until they toast one step further.</p>
         <p class="soon">Coming soon to the App Store</p>
-        <ul class="facts" aria-label="At a glance">
+        <ul class="facts" role="list" aria-label="At a glance">
           <li>No ads</li>
           <li>No account</li>
           <li>Plays offline</li>
@@ -135,14 +135,13 @@
         <figcaption>Camp Eighteen asks for two Amber.</figcaption>
       </figure>
     </div>
-  </main>
-</div>
+  </div>
 
 <section aria-labelledby="shades-title">
   <div class="wrap">
     <p class="kicker">The one rule</p>
     <h2 id="shades-title">Seven shades, Raw to Charred</h2>
-    <ol class="shades">
+    <ol class="shades" role="list">
       <li>Raw</li><li>Warm</li><li>Golden</li><li>Amber</li><li>Toasty</li><li>Dark</li><li>Charred</li>
     </ol>
     <p class="shades-note">When two marshmallows of the same shade land on top of each other, they toast into the next
@@ -183,7 +182,7 @@
     <div>
       <p class="kicker">How to play</p>
       <h2 id="play-title">Three steps a camp</h2>
-      <ol class="steps">
+      <ol class="steps" role="list">
         <li><strong>Read the order.</strong> Every camp asks for something like “Golden ×3” within a set number of
           tilts.</li>
         <li><strong>Spin to choose a floor.</strong> Pick the face that will stack equal shades.</li>
@@ -222,12 +221,13 @@
   </div>
 </section>
 
-<div class="closing">
+<section class="closing" aria-labelledby="closing-title">
   <div class="wrap">
-    <h2>Coming soon to the App Store.</h2>
-    <p>For iPhone. Questions before then: <a href="support.html" style="color: inherit">support</a>.</p>
+    <h2 id="closing-title">Coming soon to the App Store.</h2>
+    <p>For iPhone. Questions before then: <a href="support.html">support</a>.</p>
   </div>
-</div>
+</section>
+</main>
 
 <footer>
   <div class="wrap">

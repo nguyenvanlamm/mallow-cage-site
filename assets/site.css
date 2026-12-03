@@ -19,7 +19,9 @@ body { margin: 0; color: var(--ink); background: var(--low-sun); font: 18px/1.6 
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--deep-spruce); text-underline-offset: 3px; }
 a:hover { color: var(--ink); }
-a:focus-visible, summary:focus-visible { outline: 3px solid var(--deep-spruce); outline-offset: 3px; border-radius: 4px; }
+a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid var(--deep-spruce); outline-offset: 3px; border-radius: 4px; }
+/* On the two dark bands the spruce ring would vanish (1.0:1); golden reads at 6.3:1 and 8.4:1. */
+.closing :focus-visible, footer :focus-visible { outline-color: var(--golden); }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.15; margin: 0; text-wrap: balance; }
 p { margin: 0; text-wrap: pretty; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
@@ -34,11 +36,11 @@ p { margin: 0; text-wrap: pretty; }
 .ramp i:nth-child(4) { background: var(--amber); } .ramp i:nth-child(5) { background: var(--toasty); }
 .ramp i:nth-child(6) { background: var(--dark); } .ramp i:nth-child(7) { background: var(--charred); }
 
-.top { padding: 28px 0 0; }
+.top { padding: 28px 0 0; background: var(--haze); } /* same colour the hero gradient starts on, so the seam is invisible */
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { text-decoration: none; color: var(--ink); display: inline-block; }
 .brand span { font-family: var(--serif); font-size: 28px; line-height: 1; }
-.top nav a { margin-left: 18px; font-weight: 700; font-size: 16px; }
+.top nav a { margin-left: 18px; font-weight: 700; font-size: 16px; display: inline-block; padding: 10px 0; } /* 44 px tall tap area, same look */
 
 /* Hero: the sky haze of the game's backdrop. */
 .hero { background: linear-gradient(180deg, var(--haze) 0%, var(--sun-haze) 45%, var(--low-sun) 100%); padding-bottom: 72px; }
@@ -83,16 +85,17 @@ section h2 { font-size: clamp(30px, 4vw, 40px); }
 .faq details { border-bottom: 1px solid var(--birch-shade); padding: 16px 0; }
 .faq summary { cursor: pointer; font-weight: 700; font-size: 19px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; font-family: var(--serif); font-size: 24px; line-height: 1; }
-.faq details[open] summary::after { content: "–"; }
+.faq summary::after { content: "+"; content: "+" / ""; font-family: var(--serif); font-size: 24px; line-height: 1; } /* empty alt: the open state is already announced */
+.faq details[open] summary::after { content: "–"; content: "–" / ""; }
 .faq details p { margin-top: 10px; }
 
 .closing { background: var(--deep-spruce); color: var(--birch-text); text-align: center; padding: 64px 0; }
 .closing h2 { font-size: clamp(30px, 4vw, 40px); }
 .closing p { margin-top: 12px; }
-footer { background: var(--spruce-shadow); color: var(--birch-text); font-size: 15px; padding: 28px 0; }
-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
-footer a { color: var(--birch-text); }
+.closing a { color: var(--birch-text); }
+footer { background: var(--spruce-shadow); color: var(--birch-text); font-size: 15px; padding: 18px 0; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 12px; }
+footer a { color: var(--birch-text); display: inline-block; padding: 10px 0; }
 
 /* Policy pages. */
 .doc { max-width: 680px; margin: 0 auto; padding: 40px 24px 72px; }
