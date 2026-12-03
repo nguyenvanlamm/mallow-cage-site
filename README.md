@@ -15,3 +15,7 @@ Static HTML with no build step. GitHub Pages publishes the `main` branch from th
   Hyperlegible, both under the SIL Open Font License 1.1 (texts beside them).
 - The privacy page must match what the app really stores (`lib/game/progress.dart`, `toJson`): change the app,
   change this page.
+- `sitemap.xml` and `llms.txt` sit at the site root for search engines and AI assistants; the host-root
+  `robots.txt` and `llms.txt` (in the `nguyenvanlamm.github.io` repo) point to them. A `robots.txt` in this repo would
+  not be read. When the copy changes, update `llms.txt` and the JSON-LD in each page's `<head>` to match, and the
+  `<lastmod>` dates in `sitemap.xml`.

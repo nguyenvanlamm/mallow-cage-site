@@ -1,0 +1,11 @@
+# Mallow Cage
+
+> Mallow Cage is a turn-based 3D puzzle game for iPhone. A wire cage hangs over a lakeside campfire, full of marshmallows: spin it, tilt it, and let matching shades stack until they toast one step further. Coming soon to the App Store. All 60 camps are free, with no ads and no account, and it plays offline.
+
+Facts: Drag sideways to spin the cage a quarter turn and look around it; spinning is free. Drag down to tilt it toward you: the near face becomes the floor and everything falls, and each tilt uses one move. There are seven shades, Raw, Warm, Golden, Amber, Toasty, Dark and Charred. When two marshmallows of the same shade land on top of each other, they toast into the next one, and one tilt can set off a chain. Two Charred burn away in a Flare. Only marshmallows stacked in the same column stick together, so the face you choose as the floor decides which ones meet. Before you tilt, the bag on the crossbar shows which column it will drop into and what it will drop; if that column is full, the camp is lost ("Too full!"). Every camp asks for an order, such as "Golden ×3", within a set number of tilts. There are 60 hand-tuned camps on 4 trails around the lake; pine cones get in the way, and some camps have a hatch that drops them into the fire. Do-Over takes back your last tilt, Snack removes one marshmallow or pine cone, and Add a Log gives five more tilts; all three are earned by playing. Two optional purchases: Bottomless Bag, a one-time unlock for the endless mode, and Camp Box, which holds 3 Do-Over, 3 Snack and 3 Add a Log. Restore purchases is in the game's Settings. Progress is saved on the device only and is not synced between devices. No account, no ads, no analytics; nothing about you is collected. Support email: lamnv260398@gmail.com.
+
+## Pages
+
+- [Mallow Cage](https://nguyenvanlamm.github.io/mallow-cage-site/): what the game is, how it plays, what it costs, and common questions
+- [Support](https://nguyenvanlamm.github.io/mallow-cage-site/support.html): contact, how to play, purchases and restoring them, and where progress is kept
+- [Privacy Policy](https://nguyenvanlamm.github.io/mallow-cage-site/privacy.html): what stays on the device and what the game never collects
