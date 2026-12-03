@@ -20,7 +20,9 @@ Static HTML with no build step. GitHub Pages publishes the `main` branch from th
   `description` and `creativeWorkStatus`, the share text in `assets/site.js` and its mailto: body in `index.html`,
   `llms.txt`, and `assets/og.jpg`.
 - Colours come from the game's `lib/theme/tokens.dart`. The fonts in `assets/fonts/` are Young Serif and Atkinson
-  Hyperlegible, both under the SIL Open Font License 1.1 (texts beside them).
+  Hyperlegible, both under the SIL Open Font License 1.1 (texts beside them), subset to Latin and stored as WOFF
+  (`pyftsubset --unicodes=U+0020-007E,U+00A0-00FF,U+2013-2026,U+2190-2193,... --flavor=woff`). If new copy needs a
+  character outside that set, re-subset from the game's TTF files.
 - The privacy page must match what the app really stores (`lib/game/progress.dart`, `toJson`): change the app,
   change this page.
 - `sitemap.xml` and `llms.txt` sit at the site root for search engines and AI assistants; the host-root

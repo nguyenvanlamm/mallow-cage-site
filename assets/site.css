@@ -1,7 +1,8 @@
 /* Mallow Cage site: the game's lakeshore-dusk tokens (lib/theme/tokens.dart) and its two OFL fonts. */
-@font-face { font-family: "Young Serif"; src: url("fonts/young_serif_regular.ttf") format("truetype"); font-display: swap; }
-@font-face { font-family: "Atkinson Hyperlegible"; src: url("fonts/atkinson_hyperlegible_regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Atkinson Hyperlegible"; src: url("fonts/atkinson_hyperlegible_bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+/* Fonts are subset to Latin (OFL allows it; no Reserved Font Name); stored as WOFF: 216 KB of TTF became 71 KB. Only Young Serif is preloaded: preloading the body font too delayed first paint in the lab run. */
+@font-face { font-family: "Young Serif"; src: url("fonts/young_serif_regular.woff") format("woff"); font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url("fonts/atkinson_hyperlegible_regular.woff") format("woff"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url("fonts/atkinson_hyperlegible_bold.woff") format("woff"); font-weight: 700; font-display: swap; }
 
 :root {
   --haze: #AFA892; --sun-haze: #DCCB9E; --low-sun: #F5EBC8; --birch: #F1EDE4; --birch-shade: #DCD5C6;
