@@ -1,4 +1,4 @@
-/* Mallow Cage site: the share action and the price link.
+/* Mallow Cage site: the share action, the price link and the gameplay clip.
    First-party, no network requests, no storage, nothing collected. */
 (() => {
   'use strict';
@@ -55,5 +55,61 @@
       const answer = document.getElementById('price');
       if (answer) answer.open = true;
     });
+  }
+
+  // Gameplay clip: plays muted and looped only while on screen, never with
+  // prefers-reduced-motion (the still poster stays), and always has a pause button.
+  const clip = document.querySelector('[data-clip]');
+  if (clip) {
+    const video = clip.querySelector('video');
+    const button = clip.querySelector('[data-clip-toggle]');
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let pausedByVisitor = reduce.matches;
+
+    const show = (playing) => {
+      button.dataset.state = playing ? 'playing' : 'paused';
+      button.setAttribute('aria-label', playing ? 'Pause the clip' : 'Play the clip');
+    };
+    const play = () => {
+      video.preload = 'auto';
+      const started = video.play();
+      if (started) {
+        started.then(() => show(true)).catch((err) => {
+          show(false);
+          if (err && err.name === 'NotSupportedError') button.hidden = true; // no playable source: keep the poster
+        });
+      }
+    };
+
+    button.hidden = false;
+    show(false);
+    button.addEventListener('click', () => {
+      if (video.paused) {
+        pausedByVisitor = false;
+        play();
+      } else {
+        pausedByVisitor = true;
+        video.pause();
+        show(false);
+      }
+    });
+    reduce.addEventListener?.('change', () => {
+      if (reduce.matches && !video.paused) {
+        pausedByVisitor = true;
+        video.pause();
+        show(false);
+      }
+    });
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) {
+          if (!pausedByVisitor) play();
+        } else if (!video.paused) {
+          video.pause();
+          show(false);
+        }
+      }, { rootMargin: '120px' }).observe(video);
+    }
   }
 })();

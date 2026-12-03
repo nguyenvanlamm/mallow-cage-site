@@ -10,7 +10,15 @@ Static HTML with no build step. GitHub Pages publishes the `main` branch from th
 `main` updates the site. No GitHub Actions.
 
 - `assets/play.jpg` and `assets/home.jpg` are 2x captures of the real game screens; the icons come from the game's
-  `assets/icon/icon-1024.png`; `assets/og.jpg` combines the two for link previews.
+  `assets/icon/icon-1024.png`. `assets/og.jpg` (1200x630, link previews) sets the headline in the site fonts beside a
+  real frame of Camp Forty-Seven (`build/scene_check/store_m8_tilt_18.png` in the game repo).
+- `assets/clip-golden.mp4` / `.webm` is a muted 4 s loop of real frames (`store_m8_tilt_00`-`18`: one tilt ending in
+  "Golden!"); `assets/clip-golden.jpg` is its still poster. `assets/site.js` plays it only while on screen, never with
+  prefers-reduced-motion, and gives it a pause button. The same first-party script runs the "Send Mallow Cage to a
+  friend" share action (Web Share API, copy-link fallback, mailto: without JS). No network requests, nothing stored.
+- At launch, replace every "coming soon": the hero status line and closing heading in `index.html`, the JSON-LD
+  `description` and `creativeWorkStatus`, the share text in `assets/site.js` and its mailto: body in `index.html`,
+  `llms.txt`, and `assets/og.jpg`.
 - Colours come from the game's `lib/theme/tokens.dart`. The fonts in `assets/fonts/` are Young Serif and Atkinson
   Hyperlegible, both under the SIL Open Font License 1.1 (texts beside them).
 - The privacy page must match what the app really stores (`lib/game/progress.dart`, `toJson`): change the app,
