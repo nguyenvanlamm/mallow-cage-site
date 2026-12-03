@@ -75,8 +75,13 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it free? Are there ads?",
+          "name": "What does it cost? Are there ads?",
           "acceptedAnswer": { "@type": "Answer", "text": "All 60 camps are free, with no ads. Two optional purchases: Bottomless Bag, a one-time unlock for the endless mode, and Camp Box, which holds 3 Do-Over, 3 Snack and 3 Add a Log." }
+        },
+        {
+          "@type": "Question",
+          "name": "How is it different from other merge puzzles?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The board is a cage you turn in your hands. Spin it to choose which face is nearest, tilt it toward you, and that face becomes the floor, so gravity decides which shades meet. It is turn-based: a puzzle about gravity and planning ahead, across 60 hand-tuned camps." }
         },
         {
           "@type": "Question",
@@ -109,6 +114,7 @@
       <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </a>
     <nav aria-label="Site">
+      <a href="#price">Price</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
     </nav>
@@ -119,11 +125,15 @@
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
+        <p class="kicker hero-kicker">A cozy 3D puzzle for iPhone</p>
         <h1>Tilt the cage. Toast every marshmallow golden.</h1>
         <p class="lede">A wire cage hangs over a lakeside campfire, full of marshmallows. Spin it, tilt it, and let
           matching shades stack until they toast one step further.</p>
-        <p class="soon">Coming soon to the App Store</p>
+        <div class="cta-row">
+          <p class="soon">Coming soon to the App Store</p>
+        </div>
         <ul class="facts" role="list" aria-label="At a glance">
+          <li>60 free camps</li>
           <li>No ads</li>
           <li>No account</li>
           <li>Plays offline</li>
@@ -145,7 +155,7 @@
       <li>Raw</li><li>Warm</li><li>Golden</li><li>Amber</li><li>Toasty</li><li>Dark</li><li>Charred</li>
     </ol>
     <p class="shades-note">When two marshmallows of the same shade land on top of each other, they toast into the next
-      one. One tilt can set off a chain. Two Charred burn away in a Flare.</p>
+      one. Line up a column and one tilt toasts several in a row. Two Charred burn away in a Flare.</p>
   </div>
 </section>
 
@@ -199,10 +209,16 @@
   <div class="wrap">
     <h2 id="faq-title">Questions</h2>
     <div class="faq-list">
-      <details>
-        <summary>Is it free? Are there ads?</summary>
+      <details id="price" open>
+        <summary>What does it cost? Are there ads?</summary>
         <p>All 60 camps are free, with no ads. Two optional purchases: Bottomless Bag, a one-time unlock for the
           endless mode, and Camp Box, which holds 3 Do-Over, 3 Snack and 3 Add a Log.</p>
+      </details>
+      <details>
+        <summary>How is it different from other merge puzzles?</summary>
+        <p>The board is a cage you turn in your hands. Spin it to choose which face is nearest, tilt it toward you,
+          and that face becomes the floor, so gravity decides which shades meet. It is turn-based: a puzzle about
+          gravity and planning ahead, across 60 hand-tuned camps.</p>
       </details>
       <details>
         <summary>Does it need a connection?</summary>
@@ -224,7 +240,9 @@
 <section class="closing" aria-labelledby="closing-title">
   <div class="wrap">
     <h2 id="closing-title">Coming soon to the App Store.</h2>
-    <p>For iPhone. Questions before then: <a href="support.html">support</a>.</p>
+    <p>For iPhone. No ad after a camp, no account to make, no signal needed: just the cage, the fire and the next
+      camp.</p>
+    <p class="closing-help">Questions before then: <a href="support.html">support</a>.</p>
   </div>
 </section>
 </main>
